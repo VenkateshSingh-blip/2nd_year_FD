@@ -12,4 +12,5 @@ third();
 function  third(){
 console.log("third");
 }
+
 first();
