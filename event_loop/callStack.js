@@ -3,7 +3,6 @@ function  first(){
 
 second();
 }
-
 function  second(){
 console.log("second");
 third();
