@@ -5,5 +5,4 @@ const s = {
     }
 };
 
-
 s.showname();
