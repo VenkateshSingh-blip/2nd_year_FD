@@ -4,5 +4,4 @@ const s = {
         console.log(this.name);
     }
 };
-
 s.showname();
